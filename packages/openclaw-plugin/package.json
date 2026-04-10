@@ -1,0 +1,14 @@
+{
+  "name": "@productier/openclaw-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "check": "node --test",
+    "describe": "node ./src/cli.mjs describe"
+  }
+}

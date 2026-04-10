@@ -1,0 +1,16 @@
+{
+  "name": "@productier/auth-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.mjs",
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/auth.mjs"
+  },
+  "dependencies": {
+    "better-auth": "^1.5.6",
+    "kysely": "^0.28.14",
+    "nodemailer": "^6.10.1",
+    "pg": "^8.20.0"
+  }
+}

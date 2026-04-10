@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Productier restore drill weekly
+
+[Timer]
+OnCalendar=Sun *-*-* 03:30:00
+Persistent=true
+Unit=productier-restore-drill.service
+
+[Install]
+WantedBy=timers.target

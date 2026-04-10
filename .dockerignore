@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+**/node_modules
+apps/frontend/.output
+apps/frontend/.vinxi
+dist
+data
+*.log
+.env
+.env.local
+.env.production
+.DS_Store
